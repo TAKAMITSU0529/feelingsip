@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feelings - 伝えるコンシェルジュ</title>
+    <meta name="description" content="想いを、カタチにして伝える。会社の魅力をみつける。株式会社feelingsのウェブサイトです。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">
+            <img src="images/logo.png" alt="feelings">
+        </div>
+        <div class="loading-bar">
+            <div class="loading-bar__fill"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header__inner">
+            <h1 class="header__logo">
+                <a href="#top">
+                    <img src="images/logo.png" alt="feelings 伝えるコンシェルジュ">
+                </a>
+            </h1>
+            <nav class="header__nav" id="headerNav">
+                <ul class="header__list">
+                    <li class="header__item"><a href="#concept" data-text="私たちの取組">私たちの取組</a></li>
+                    <li class="header__item"><a href="#service" data-text="サービス">サービス</a></li>
+                    <li class="header__item"><a href="#works" data-text="制作実績">制作実績</a></li>
+                    <li class="header__item"><a href="#company" data-text="会社概要">会社概要</a></li>
+                </ul>
+                <div class="header__cta">
+                    <a href="#contact" class="btn-contact">
+                        <span>お問い合わせ</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </nav>
+            <!-- Mobile Menu Toggle -->
+            <button class="hamburger" id="hamburger" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav__inner">
+            <ul class="mobile-nav__list">
+                <li><a href="#concept">私たちの取組</a></li>
+                <li><a href="#service">サービス</a></li>
+                <li><a href="#works">制作実績</a></li>
+                <li><a href="#company">会社概要</a></li>
+                <li><a href="#contact" class="mobile-nav__cta">お問い合わせ</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="top">
+            <div class="hero__bg">
+                <div class="hero__gradient-orb hero__gradient-orb--1"></div>
+                <div class="hero__gradient-orb hero__gradient-orb--2"></div>
+                <div class="hero__gradient-orb hero__gradient-orb--3"></div>
+                <div class="hero__grid-pattern"></div>
+            </div>
+            <div class="hero__inner">
+                <div class="hero__content" data-animate="fade-up">
+                    <p class="hero__label">
+                        <span class="hero__label-line"></span>
+                        伝えるコンシェルジュ
+                    </p>
+                    <h2 class="hero__title">
+                        <span class="hero__title-line" data-animate="split-text">想いを、カタチにして伝える。</span>
+                        <span class="hero__title-line" data-animate="split-text">会社の魅力をみつける。</span>
+                    </h2>
+                    <div class="hero__scroll-indicator">
+                        <span class="hero__scroll-text">Scroll</span>
+                        <span class="hero__scroll-line"></span>
+                    </div>
+                </div>
+                <div class="hero__visual" data-animate="fade-up" data-delay="0.3">
+                    <div class="hero__image-wrapper">
+                        <img src="images/pencill2.png" alt="Pen illustration">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concept Section -->
+        <section class="concept" id="concept">
+            <div class="concept__header" data-animate="fade-up">
+                <div class="section-label">
+                    <span class="section-label__en">CONCEPT</span>
+                    <span class="section-label__line"></span>
+                </div>
+                <div class="section-title-img">
+                    <img src="images/section_title_concept.png" alt="CONCEPT">
+                </div>
+            </div>
+
+            <div class="concept__inner">
+                <!-- Part 1: Philosophy -->
+                <div class="concept__block concept__block--philosophy">
+                    <div class="concept__lead" data-animate="fade-right">
+                        <h3 class="concept__lead-text">
+                            会社や働く人の想いを知る、<br>
+                            だから絆が強まる。
+                        </h3>
+                        <div class="concept__lead-accent"></div>
+                    </div>
+                    <div class="concept__description" data-animate="fade-left">
+                        <div class="concept__description-inner">
+                            <p>働く人たちが課題を見つけ、
+                                それを解決していく姿は魅力的に
+                                感じます。その姿に秘める想いが
+                                その会社の強みであり、それを知る
+                                ことで絆が強まります。</p>
+                            <p>私たちはfeelingsは、ニュースレター制作
+                                を通じて、そこで働く人たちがまだ気づ
+                                いていない会社の魅力を会って、話
+                                して一緒にさがし、カタチにしていくパ
+                                ートナーです。社内報のようなストーリ
+                                ーあるニュースレターで自然に会社の魅
+                                力を伝えれたら素敵ですよね。</p>
+                            <p>Feelingsと一緒に会社の課題と魅力を
+                                見つけませんか？</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 2: Illustration -->
+                <div class="concept__block concept__block--illustration">
+                    <div class="concept__text-side" data-animate="fade-right">
+                        <p class="concept__sub-lead">
+                            株式会社Feelingsは<br>
+                            人や会社の魅力をさがし、<br>
+                            一緒にカタチにしていく<br>
+                            会社です。
+                        </p>
+                    </div>
+                    <div class="concept__image-side" data-animate="fade-left">
+                        <div class="concept__image-frame">
+                            <img src="images/concept.jpg" alt="Connecting people illustration">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHAT Section -->
+        <section class="what" id="what">
+            <div class="section-title-wrapper" data-animate="fade-up">
+                <div class="vertical-title">WHAT</div>
+                <h2 class="section-heading">feelingsがつくるニュースレターとは</h2>
+            </div>
+
+            <div class="what__inner">
+                <div class="what__content">
+                    <div class="what__text-group" data-animate="fade-up">
+                        <p class="what__text">
+                            会社のことを知って興味をもってもらう
+                            ために、<strong>社員はもちろん、社員の家族、
+                                取引先や顧客、地域、リクルートにも
+                                知ってもらえる</strong>といいですよね。
+                        </p>
+                        <p class="what__text">
+                            私たちが一緒に制作する「ニュースレター」
+                            は、会社のことを社内報のような内容で
+                            ニュースレターとして発信するもの。
+                        </p>
+                        <p class="what__text">
+                            <strong>会社の想いを浸透させるための行為、
+                                親近感あるブランディング</strong>をしていく上
+                            では確実なアプローチになります。
+                        </p>
+                    </div>
+
+                    <div class="what__feature-group" data-animate="fade-up">
+                        <div class="what__feature-text">
+                            <p>特徴としてはシンプルで、<strong>制作するプロセス
+                                    で働く人たちと会って話し、関わり巻き込み
+                                    想いを伝えるコンテンツをつくります。</strong></p>
+                            <p>その時、どのタイミングで何を伝えていく
+                                かを、効果的な媒体（紙、WEB、動画など）
+                                でつくるのがポイント。</p>
+                            <p>重要なのは、働く人と一緒に「人」が主役
+                                となるコンテンツをつくることです。</p>
+                        </div>
+                        <div class="what__feature-image">
+                            <img src="images/pencill2.png" alt="Hand writing line">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newsletter Diagram -->
+                <div class="newsletter-diagram" data-animate="fade-up">
+                    <div class="newsletter-diagram__header">
+                        <h3>会社のことを知ってもらう</h3>
+                    </div>
+                    <div class="newsletter-diagram__tags">
+                        <span>会社の想いを浸透</span>
+                        <span>親近感あるブランディング</span>
+                    </div>
+
+                    <div class="newsletter-diagram__body">
+                        <div class="diagram-left">
+                            <div class="diagram-oval">News letter</div>
+                        </div>
+                        <div class="diagram-arrows">
+                            <div class="arrow-line top"></div>
+                            <div class="arrow-line middle"></div>
+                            <div class="arrow-line bottom"></div>
+                        </div>
+                        <div class="diagram-right">
+                            <div class="diagram-box">
+                                <div class="diagram-icon"><img src="images/1513415838.png" alt="Icon"></div>
+                                <div class="diagram-label">働いている人<br>働いている人の家族</div>
+                            </div>
+                            <div class="diagram-box">
+                                <div class="diagram-icon"><img src="images/1515923858-2.png" alt="Icon"></div>
+                                <div class="diagram-label">取引先<br>顧客</div>
+                            </div>
+                            <div class="diagram-box">
+                                <div class="diagram-icon"><img src="images/1533000576-2.png" alt="Icon"></div>
+                                <div class="diagram-label">地域<br>リクルート</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROBLEM Section -->
+        <section class="problem" id="problem">
+            <div class="section-title-wrapper section-title-wrapper--problem" data-animate="fade-up">
+                <div class="vertical-title">PROBLEM</div>
+                <h2 class="section-heading">こんなお悩みや課題ありませんか？</h2>
+            </div>
+
+            <div class="problem__inner">
+                <div class="bubble-container">
+                    <div class="bubble bubble-1" data-animate="fade-up" data-delay="0.1">
+                        <p>会社にもっと関心を<br>もってほしい</p>
+                    </div>
+                    <div class="bubble bubble-2" data-animate="fade-up" data-delay="0.3">
+                        <p>私たちでは社内報<br>の制作が大変</p>
+                    </div>
+                    <div class="bubble bubble-3" data-animate="fade-up" data-delay="0.5">
+                        <p>組織の一体感が薄れてきているが<br>どうしたらいいか分からない</p>
+                    </div>
+
+                    <div class="problem-illustration" data-animate="scale-in">
+                        <img src="images/1544004280.png" alt="Worried person">
+                    </div>
+                </div>
+
+                <div class="problem-arrow-down">
+                    <div class="arrow-bounce">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK Section -->
+        <section class="work" id="work">
+            <div class="section-title-wrapper" data-animate="fade-up">
+                <div class="vertical-title">WORK</div>
+                <h2 class="section-heading">feelingsの強み</h2>
+            </div>
+
+            <div class="work__inner">
+                <div class="work__content-box" data-animate="fade-up">
+                    <div class="work__message-box">
+                        <p>社内を深く知るからこそ<br>
+                            重要なコアメッセージを外部へ発信できる。</p>
+                    </div>
+
+                    <div class="work__desc-area">
+                        <div class="work__text">
+                            <p>制作プロセスで社内と深く関わり知れるからこそ
+                                重要なコアメッセージを外部へ発信できる。
+                                <strong>このコンテンツ制作が、feelingsの強み</strong>です。
+                            </p>
+                        </div>
+                        <div class="work__image">
+                            <img src="images/1544078504.png" alt="Understanding the company">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work__diagram" data-animate="fade-up">
+                    <p class="work__diagram-title">会社の理念・社内の想い</p>
+                    <div class="work__tree">
+                        <div class="tree-root">
+                            <span class="root-node">社内報</span>
+                        </div>
+                        <div class="tree-lines">
+                            <span class="line-branch"></span>
+                        </div>
+                        <div class="tree-leaves">
+                            <div class="leaf-node">パンフレット</div>
+                            <div class="leaf-node">リクルート</div>
+                            <div class="leaf-node">WEBサイト</div>
+                            <div class="leaf-node">動画制作</div>
+                            <div class="leaf-node">LPページ</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOLUTION Section -->
+        <section class="solution" id="solution">
+            <div class="section-title-wrapper" data-animate="fade-up">
+                <div class="vertical-title">SOLUTION</div>
+                <h2 class="section-heading">feelingsなら</h2>
+            </div>
+
+            <div class="solution__inner">
+                <div class="solution__intro">
+                    <div class="solution__text" data-animate="fade-right">
+                        <p>人に特化した独自のヒアリング手法をメイ
+                            ンに想いや理念を伝える<strong>人に響く制作物</strong>
+                            としてカタチにし、情報を届けます。</p>
+                        <p>それによって社内の意思・交流を促進する
+                            ことで、<strong>人の意思疎通やモチベーションの
+                                向上を図ります。</strong></p>
+                        <p><strong>そして、会社の組織を活性化・業績の向上
+                                へと繋がります。</strong></p>
+                    </div>
+                    <div class="solution__image" data-animate="fade-left">
+                        <img src="images/1568596773.png" alt="Hearing process">
+                    </div>
+                </div>
+
+                <div class="solution__list">
+                    <!-- Row 1 -->
+                    <div class="solution__item" data-animate="fade-up">
+                        <div class="sol-number">01</div>
+                        <div class="sol-problem">
+                            <p>会社にもっと関心を<br>もってほしい</p>
+                        </div>
+                        <div class="sol-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </div>
+                        <div class="sol-answer">
+                            <p>社長、経営幹部、社員、パート、アルバイトなど働く
+                                全ての人を対象に、インタビューを通して本人が感じる
+                                会社のことや仲間のことの話しをコンテンツにします。
+                                いま、働いている人は何を感じ何が課題なのかを知る
+                                ことから始めます。</p>
+                        </div>
+                    </div>
+                    <!-- Row 2 -->
+                    <div class="solution__item" data-animate="fade-up">
+                        <div class="sol-number">02</div>
+                        <div class="sol-problem">
+                            <p>私たちでは、社内報の<br>制作が大変</p>
+                        </div>
+                        <div class="sol-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </div>
+                        <div class="sol-answer">
+                            <p>他の業務と兼任で、社内報制作の担当する方が多い
+                                ため、私たちのような第三者がサポートして、企画、
+                                取材、デザイン、編集、印刷までの管理進行していく
+                                仕組みをつくります。</p>
+                        </div>
+                    </div>
+                    <!-- Row 3 -->
+                    <div class="solution__item" data-animate="fade-up">
+                        <div class="sol-number">03</div>
+                        <div class="sol-problem">
+                            <p>組織の一体感が薄れてきている<br>が、どうしたらいいのか分からない</p>
+                        </div>
+                        <div class="sol-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </div>
+                        <div class="sol-answer">
+                            <p>会社の業務内容だけではなく、社員の人柄や
+                                出来事など社内で交流するきっかけとなる
+                                情報も共有し、組織を活性化させます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE Section -->
+        <section class="service" id="service">
+            <div class="service__header" data-animate="fade-up">
+                <div class="section-label">
+                    <span class="section-label__en">SERVICE</span>
+                    <span class="section-label__line"></span>
+                </div>
+                <div class="section-title-img">
+                    <img src="images/section_title_service.png" alt="SERVICE">
+                </div>
+            </div>
+
+            <div class="service__inner">
+                <!-- Service 01 -->
+                <div class="service__item" data-animate="fade-up">
+                    <div class="service__content">
+                        <div class="service__num">SERVICE. <span class="num-big">01</span></div>
+                        <h3 class="service__title">伝える社内報</h3>
+                        <div class="service__text">
+                            <p>社内の情報や想いを、組織で共有する社内報の
+                                制作をいたします。
+                                企画から取材、デザイン、編集、印刷までを
+                                フルパッケージで行います。</p>
+                        </div>
+                    </div>
+                    <div class="service__img">
+                        <img src="images/service01.jpg" alt="Service 1">
+                    </div>
+                </div>
+
+                <!-- Service 02 -->
+                <div class="service__item service__item--reverse" data-animate="fade-up">
+                    <div class="service__content">
+                        <div class="service__num">SERVICE. <span class="num-big">02</span></div>
+                        <h3 class="service__title">企業のコーポレートサイト<br>の制作</h3>
+                        <div class="service__text">
+                            <p>自治体からの制作物から、企業のパンフレット
+                                まで。伝えたい想いやテーマをターゲット層に
+                                刺さるように企画・制作いたします。</p>
+                        </div>
+                    </div>
+                    <div class="service__img">
+                        <img src="images/service02.jpg" alt="Service 2">
+                    </div>
+                </div>
+
+                <!-- Service 03 -->
+                <div class="service__item" data-animate="fade-up">
+                    <div class="service__content">
+                        <div class="service__num">SERVICE. <span class="num-big">03</span></div>
+                        <h3 class="service__title">採用コンサルティング</h3>
+                        <div class="service__text">
+                            <p>徹底的なヒアリングを通してブランディング
+                                作りを行います。会社の最も核となる部分や
+                                強みなどの魅力を伝える効果的なWEBサイト
+                                や求人ページ、動画やLPページの制作をいた
+                                します。</p>
+                        </div>
+                    </div>
+                    <div class="service__img">
+                        <img src="images/service03.jpg" alt="Service 3">
+                    </div>
+                </div>
+
+                <!-- Service 04 -->
+                <div class="service__item service__item--reverse" data-animate="fade-up">
+                    <div class="service__content">
+                        <div class="service__num">SERVICE. <span class="num-big">04</span></div>
+                        <h3 class="service__title">社内課題ディープリスニング</h3>
+                        <div class="service__text">
+                            <p>自治体からの制作物から、企業のパンフレット
+                                まで。伝えたい想いやテーマをターゲット層に
+                                刺さるように企画・制作いたします。</p>
+                        </div>
+                    </div>
+                    <div class="service__img">
+                        <img src="images/shutterstock_1935678226.png" alt="Service 4">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FLOW Section -->
+        <section class="flow" id="flow">
+            <div class="section-title-wrapper" data-animate="fade-up">
+                <div class="vertical-title">FLOW</div>
+                <h2 class="section-heading">制作の流れ</h2>
+            </div>
+
+            <div class="flow__inner">
+                <div class="flow__timeline">
+                    <div class="flow__line"></div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0">
+                        <div class="flow__step-number">01</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/1568596773.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">打ち合わせ</p>
+                                <p class="flow__desc">（制作物の方針を決める）</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.05">
+                        <div class="flow__step-number">02</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/1544078504.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">見積提示・正式発注</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.1">
+                        <div class="flow__step-number">03</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/1568596773.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">打ち合わせ</p>
+                                <p class="flow__desc">（具体的な制作内容を決める）</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.15">
+                        <div class="flow__step-number">04</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/1544004280.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">取材・インタビュー</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.2">
+                        <div class="flow__step-number">05</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/pencill2.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">コンテンツを作る素材集め</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.25">
+                        <div class="flow__step-number">06</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/pencill2.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">ラフ案の作成</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.3">
+                        <div class="flow__step-number">07</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/1513415838.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">ご提案</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.35">
+                        <div class="flow__step-number">08</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/1533000576-2.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">フィードバック修正</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.4">
+                        <div class="flow__step-number">09</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/1515923858-2.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">最終案・最終調整</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow__item" data-animate="fade-up" data-delay="0.45">
+                        <div class="flow__step-number">10</div>
+                        <div class="flow__step-content">
+                            <div class="flow__step-icon">
+                                <img src="images/1513415838.png" alt="Icon">
+                            </div>
+                            <div class="flow__text">
+                                <p class="flow__title">納品</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCTION Section -->
+        <section class="production" id="works">
+            <div class="section-title-wrapper" data-animate="fade-up">
+                <div class="vertical-title">PRODUCTION</div>
+                <h2 class="section-heading">制作実績</h2>
+            </div>
+
+            <div class="production__inner">
+                <div class="production__grid">
+                    <div class="production__card" data-animate="fade-up" data-delay="0">
+                        <div class="production__img">
+                            <img src="images/production_maruha.jpg" alt="Maruha">
+                        </div>
+                        <div class="production__txt">
+                            <p class="prod-desc">数店舗ある車内の情報共有ツールとお客様への発信</p>
+                            <hr class="prod-line">
+                            <p class="prod-client">業種｜飲食業<br>株式会社まるは様</p>
+                        </div>
+                    </div>
+                    <div class="production__card" data-animate="fade-up" data-delay="0.1">
+                        <div class="production__img">
+                            <img src="images/production_motors.jpg" alt="Motors">
+                        </div>
+                        <div class="production__txt">
+                            <p class="prod-desc">社内報の観点で地域へ会社で働いている人の紹介と地元の愛知県知多半島の魅力を紹介</p>
+                            <hr class="prod-line">
+                            <p class="prod-client">業種｜自動車整備・販売業<br>株式会社豊浜モータース様</p>
+                        </div>
+                    </div>
+                    <div class="production__card" data-animate="fade-up" data-delay="0.2">
+                        <div class="production__img">
+                            <img src="images/production_chita_egg.jpg" alt="Chita Egg">
+                        </div>
+                        <div class="production__txt">
+                            <p class="prod-desc">社員に向けて会社のことを詳しく知ってもらうためのツール</p>
+                            <hr class="prod-line">
+                            <p class="prod-client">業種｜畜産農業・卸売業<br>株式会社知多エッグ様</p>
+                        </div>
+                    </div>
+                    <div class="production__card" data-animate="fade-up" data-delay="0.3">
+                        <div class="production__img">
+                            <img src="images/production_agument.jpg" alt="Agument">
+                        </div>
+                        <div class="production__txt">
+                            <p class="prod-desc">会社のサービスと想いをWebサイトにまとめ発信</p>
+                            <hr class="prod-line">
+                            <p class="prod-client">業種｜サービス業<br>株式会社 稲葉エネクス</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="btn-area" data-animate="fade-up">
+                    <a href="#" class="btn-more">
+                        <span>一覧を見る</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWS Section -->
+        <section class="news" id="news">
+            <div class="section-title-wrapper" data-animate="fade-up">
+                <div class="vertical-title">NEWS</div>
+                <h2 class="section-heading">お知らせ</h2>
+            </div>
+
+            <div class="news__inner">
+                <div class="news__list">
+                    <a href="#" class="news__item" data-animate="fade-up" data-delay="0">
+                        <div class="news__thumb">
+                            <img src="images/shutterstock_1935678226.png" alt="News 1">
+                        </div>
+                        <div class="news__body">
+                            <div class="news__meta">
+                                <span class="news__date">2022/02/20</span>
+                                <span class="news__tag">お知らせ</span>
+                            </div>
+                            <p class="news__title">ホームページリニューアル中です</p>
+                        </div>
+                    </a>
+                    <a href="#" class="news__item" data-animate="fade-up" data-delay="0.15">
+                        <div class="news__thumb">
+                            <img src="images/service03.jpg" alt="News 2">
+                        </div>
+                        <div class="news__body">
+                            <div class="news__meta">
+                                <span class="news__date">2022/08/20</span>
+                                <span class="news__tag">お知らせ</span>
+                            </div>
+                            <p class="news__title">Feelingsの強みを追記しました！</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPANY Section -->
+        <section class="company" id="company">
+            <div class="section-title-wrapper" data-animate="fade-up">
+                <div class="vertical-title">COMPANY</div>
+                <h2 class="section-heading">会社概要</h2>
+            </div>
+
+            <div class="company__inner" data-animate="fade-up">
+                <div class="company__card">
+                    <div class="company__info">
+                        <table class="company__table">
+                            <tr>
+                                <th>会社名</th>
+                                <td>株式会社Feelings</td>
+                            </tr>
+                            <tr>
+                                <th>所在地</th>
+                                <td>〒470-2204 愛知県知多郡阿久比町宮津小廻間７４−５８</td>
+                            </tr>
+                            <tr>
+                                <th>TEL</th>
+                                <td>052-253-9901</td>
+                            </tr>
+                            <tr>
+                                <th>Email</th>
+                                <td>info@feelings.co.jp</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- CONTACT / Footer -->
+    <footer class="footer">
+        <div class="contact-area" id="contact">
+            <div class="contact-box" data-animate="fade-up">
+                <div class="contact-logo">
+                    <img src="images/logo.png" alt="Feelings">
+                </div>
+                <p class="contact-lead">お気軽にご相談ください</p>
+                <a href="#" class="btn-contact-main">
+                    <span>制作のご相談はこちら</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <p class="contact-tel">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    052-253-9901
+                </p>
+
+                <div class="footer-nav">
+                    <a href="#concept">私たちの取組</a>
+                    <a href="#service">サービス</a>
+                    <a href="#works">制作実績</a>
+                    <a href="#company">会社概要</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <small>&copy; feelings inc.</small>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="トップへ戻る">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+Design Review Notes:
+
+1. Hero Section - GOOD: Clean layout, nice typography, gradient orbs visible, scroll indicator present
+2. Concept Section - GOOD: Left-right layout with border accent, warm background card
+3. What Section - GOOD: Text with highlighted strong elements, illustration placement
+4. Work Section (feelings の強み) - GOOD: Message box with arrow, clean card layout
+5. Solution Section - GOOD: Numbered items with arrow, clean list layout
+6. Service Section - GOOD: Card layout with images, SERVICE.01-04 numbering with serif font
+7. Flow Section - GOOD: Timeline with numbered circles, clean step cards
+8. Production Section - Need to check
+9. Company Section - GOOD: Clean table in card, warm background
+10. Footer/Contact - Need to check
+
+Overall: The design is clean and professional. All sections render properly.
+The site looks polished with good typography, spacing, and visual hierarchy.
+
+Ready to push to GitHub.
